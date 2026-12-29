@@ -1,4 +1,4 @@
-# Hi, I'm Danny 👋
+# Hi, I'm Dat (Danny) 👋
 
 Computer Science student at Northern Virginia Community College, interested in **Software / Backend Development** and **Cloud / DevOps Engineering**.
 
