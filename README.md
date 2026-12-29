@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Danny 👋
 
-<!--
-**lmd0810/lmd0810** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Northern Virginia Community College, interested in **Software / Backend Development** and **Cloud / DevOps Engineering**.
 
-Here are some ideas to get you started:
+`Python` • `Java` • `Git` • `Data Structures & Algorithms`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **[claude-guardrails](https://github.com/lmd0810/claude-guardrails)**: Claude skills that address common AI weaknesses *(in progress)*
+- **[ma-soi-online](https://github.com/luongtrieunguyen/ma-soi-online)**: online Werewolf game; I work on the in-game UI animations
+- **[youtube_playlist](https://github.com/lmd0810/youtube_playlist)**: playlist with insert, delete and move, built on a doubly linked list and hash map
+
+### Currently learning
+Java (OOP), Python, backend development, and cloud fundamentals
+
+### Contact
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/dat-le-6a1465459/)
