@@ -5,9 +5,9 @@ Computer Science student at Northern Virginia Community College, interested in *
 `Python` • `Java` • `Git` • `Data Structures & Algorithms`
 
 ### Projects
-- **[claude-guardrails](https://github.com/lmd0810/claude-guardrails)**: Claude skills that address common AI weaknesses *(in progress)*
+- **[claude-guardrails](https://github.com/danny-vbc/claude-guardrails)**: Claude skills that address common AI weaknesses *(in progress)*
 - **[ma-soi-online](https://github.com/luongtrieunguyen/ma-soi-online)**: online Werewolf game; I work on the in-game UI animations
-- **[youtube_playlist](https://github.com/lmd0810/youtube_playlist)**: playlist with insert, delete and move, built on a doubly linked list and hash map
+- **[youtube_playlist](https://github.com/danny-vbc/youtube_playlist)**: playlist with insert, delete and move, built on a doubly linked list and hash map
 
 ### Currently learning
 Java (OOP), Python, backend development, and cloud fundamentals
